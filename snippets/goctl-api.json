@@ -1,0 +1,137 @@
+{
+  "Syntax version": {
+    "prefix": "syntax",
+    "body": "syntax = \"v1\"$0",
+    "description": "Syntax version"
+  },
+  "Import an .api file": {
+    "prefix": [
+      "import",
+      "im"
+    ],
+    "body": "import \"${1:file}.api\"$0",
+    "description": "Import an .api file"
+  },
+  "Info block": {
+    "prefix": "info",
+    "body": [
+      "info (",
+      "\ttitle:   \"${1:title}\"",
+      "\tdesc:    \"${2:description}\"",
+      "\tauthor:  \"${3:author}\"",
+      "\temail:   \"${4:email}\"",
+      "\tversion: \"${5:1.0}\"",
+      ")$0"
+    ],
+    "description": "Info block"
+  },
+  "Type declaration": {
+    "prefix": "type",
+    "body": [
+      "type ${1:Name} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Type declaration"
+  },
+  "Type group": {
+    "prefix": [
+      "types",
+      "typegroup"
+    ],
+    "body": [
+      "type (",
+      "\t${1:Name} {",
+      "\t\t$0",
+      "\t}",
+      ")"
+    ],
+    "description": "Type group"
+  },
+  "Service with a route": {
+    "prefix": "service",
+    "body": [
+      "@server (",
+      "\tgroup: ${1:group}",
+      ")",
+      "service ${2:name} {",
+      "\t@handler ${3:handler}",
+      "\t${4:get} /${5:path} (${6:Request}) returns (${7:Response})$0",
+      "}"
+    ],
+    "description": "Service with a route"
+  },
+  "Service options": {
+    "prefix": [
+      "@server",
+      "server"
+    ],
+    "body": [
+      "@server (",
+      "\t${1:group}: ${2:value}",
+      ")$0"
+    ],
+    "description": "Service options"
+  },
+  "Route handler": {
+    "prefix": [
+      "@handler",
+      "handler"
+    ],
+    "body": "@handler ${1:name}$0",
+    "description": "Route handler"
+  },
+  "Route documentation": {
+    "prefix": [
+      "@doc",
+      "doc"
+    ],
+    "body": "@doc \"${1:summary}\"$0",
+    "description": "Route documentation"
+  },
+  "GET route": {
+    "prefix": "get",
+    "body": "get /${1:path} (${2:Request}) returns (${3:Response})$0",
+    "description": "GET route"
+  },
+  "POST route": {
+    "prefix": "post",
+    "body": "post /${1:path} (${2:Request}) returns (${3:Response})$0",
+    "description": "POST route"
+  },
+  "PUT route": {
+    "prefix": "put",
+    "body": "put /${1:path} (${2:Request}) returns (${3:Response})$0",
+    "description": "PUT route"
+  },
+  "DELETE route": {
+    "prefix": "delete",
+    "body": "delete /${1:path} (${2:Request}) returns (${3:Response})$0",
+    "description": "DELETE route"
+  },
+  "PATCH route": {
+    "prefix": "patch",
+    "body": "patch /${1:path} (${2:Request}) returns (${3:Response})$0",
+    "description": "PATCH route"
+  },
+  "HEAD route": {
+    "prefix": "head",
+    "body": "head /${1:path} (${2:Request}) returns (${3:Response})$0",
+    "description": "HEAD route"
+  },
+  "OPTIONS route": {
+    "prefix": "options",
+    "body": "options /${1:path} (${2:Request}) returns (${3:Response})$0",
+    "description": "OPTIONS route"
+  },
+  "CONNECT route": {
+    "prefix": "connect",
+    "body": "connect /${1:path} (${2:Request}) returns (${3:Response})$0",
+    "description": "CONNECT route"
+  },
+  "TRACE route": {
+    "prefix": "trace",
+    "body": "trace /${1:path} (${2:Request}) returns (${3:Response})$0",
+    "description": "TRACE route"
+  }
+}

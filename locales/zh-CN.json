@@ -1,0 +1,16 @@
+{
+  "go-zero support: edit .api files (highlighting, completion, navigation, checks, formatting) and generate API, RPC and model code with goctl.": "go-zero 支持：编辑 .api 文件（高亮、补全、跳转、检查、格式化），并用 goctl 生成 API、RPC 和 model 代码。",
+  "0.1.0 — first release.": "0.1.0 — 首个版本。",
+  "Goctl API File": "Goctl API 文件",
+  "Goctl API File (Full Example)": "Goctl API 文件（完整示例）",
+  "Goctl: Generate Go Code from .api": "Goctl：由 .api 生成 Go 代码",
+  "Goctl: Generate RPC Code from .proto": "Goctl：由 .proto 生成 RPC 代码",
+  "Goctl: Generate Model Code from .sql": "Goctl：由 .sql 生成 Model 代码",
+  "File naming style (gozero, goZero, go_zero, …)": "文件命名风格（gozero、goZero、go_zero 等）",
+  "Template directory (--home)": "模板目录（--home）",
+  "Template Git repository (--remote), used instead of the directory": "模板 Git 仓库（--remote），优先于模板目录",
+  "Template Git branch (--branch)": "模板 Git 分支（--branch）",
+  "Generate models with cache": "生成带缓存的 model",
+  "Model cache key prefix": "model 缓存键前缀",
+  "Model columns to ignore, comma-separated (empty: goctl's default)": "model 忽略的列，逗号分隔（留空使用 goctl 默认值）"
+}

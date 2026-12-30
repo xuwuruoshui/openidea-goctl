@@ -1,0 +1,11 @@
+{
+  "properties": {
+    "style": { "type": "string", "title": "File naming style (gozero, goZero, go_zero, …)", "default": "gozero" },
+    "templateHome": { "type": "string", "title": "Template directory (--home)", "default": "" },
+    "templateRemote": { "type": "string", "title": "Template Git repository (--remote), used instead of the directory", "default": "" },
+    "templateBranch": { "type": "string", "title": "Template Git branch (--branch)", "default": "" },
+    "modelCache": { "type": "boolean", "title": "Generate models with cache", "default": false },
+    "modelCachePrefix": { "type": "string", "title": "Model cache key prefix", "default": "" },
+    "modelIgnoreColumns": { "type": "string", "title": "Model columns to ignore, comma-separated (empty: goctl's default)", "default": "" }
+  }
+}

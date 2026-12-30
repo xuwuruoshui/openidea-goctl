@@ -1,0 +1,6 @@
+id = "goctl-api"
+name = "Goctl API"
+extensions = ["api"]
+line-comment = "//"
+block-comment = ["/*", "*/"]
+indent = { tab-size = 4, insert-spaces = false }

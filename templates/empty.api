@@ -1,0 +1,9 @@
+syntax = "v1"
+
+info (
+	title:   "title"
+	desc:    "description"
+	author:  "author"
+	email:   "email"
+	version: "1.0"
+)

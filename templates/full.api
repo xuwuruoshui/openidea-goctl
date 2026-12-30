@@ -1,0 +1,27 @@
+syntax = "v1"
+
+info (
+	title:   "title"
+	desc:    "description"
+	author:  "author"
+	email:   "email"
+	version: "1.0"
+)
+
+type (
+	HelloReq {
+		Name string `path:"name"`
+	}
+	HelloResp {
+		Message string `json:"message"`
+	}
+)
+
+@server (
+	group: hello
+)
+service demo {
+	@doc "Say hello"
+	@handler hello
+	get /hello/:name (HelloReq) returns (HelloResp)
+}

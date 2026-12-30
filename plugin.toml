@@ -1,0 +1,93 @@
+id = "xuwuruoshui.goctl"
+name = "Goctl"
+version = "0.1.0"
+description = "go-zero support: edit .api files (highlighting, completion, navigation, checks, formatting) and generate API, RPC and model code with goctl."
+authors = ["xuwuruoshui"]
+homepage = "https://github.com/xuwuruoshui/openidea-goctl"
+license = "MIT"
+change-notes = "0.1.0 — first release."
+categories = ["languages", "frameworks"]
+icon = "icon.svg"
+engines.openidea = "^1.4"
+wasm = "dist/plugin.wasm"
+activation = ["on-language:goctl-api", "on-event:file-opened", "on-event:file-saved"]
+
+[capabilities]
+# process:goctl — formatting, checking on save, and the Generate commands.
+required = ["project.read", "events", "process:goctl"]
+
+[[contributes.languages]]
+path = "languages/goctl-api.toml"
+
+[[contributes.fileIcons]]
+id = "api"
+patterns = ["*.api"]
+icon = "icons/api.svg"
+
+[[contributes.snippets]]
+language = "goctl-api"
+path = "snippets/goctl-api.json"
+
+[[contributes.providers]]
+kinds = ["completion", "definition", "diagnostics", "formatting"]
+languages = ["goctl-api"]
+
+[contributes.settings]
+schema = "settings.schema.json"
+
+[[contributes.fileTemplates]]
+id = "api-empty"
+name = "Goctl API File"
+extension = "api"
+path = "templates/empty.api"
+
+[[contributes.fileTemplates]]
+id = "api-full"
+name = "Goctl API File (Full Example)"
+extension = "api"
+path = "templates/full.api"
+
+[[contributes.commands]]
+id = "gen-api"
+title = "Goctl: Generate Go Code from .api"
+category = "Goctl"
+
+[[contributes.commands]]
+id = "gen-rpc"
+title = "Goctl: Generate RPC Code from .proto"
+category = "Goctl"
+
+[[contributes.commands]]
+id = "gen-model"
+title = "Goctl: Generate Model Code from .sql"
+category = "Goctl"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "gen-api"
+when = "resourceExtname == .api"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "gen-rpc"
+when = "resourceExtname == .proto"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "gen-model"
+when = "resourceExtname == .sql"
+
+[[contributes.menus]]
+menu = "projectView.context"
+command = "gen-api"
+when = "resourceExtname == .api"
+
+[[contributes.menus]]
+menu = "projectView.context"
+command = "gen-rpc"
+when = "resourceExtname == .proto"
+
+[[contributes.menus]]
+menu = "projectView.context"
+command = "gen-model"
+when = "resourceExtname == .sql"
